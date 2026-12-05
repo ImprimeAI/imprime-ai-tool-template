@@ -14,9 +14,16 @@
   (`worker.mjs` ou `index.html`), categoria, ícone, material, `license` e `capabilities`.
 - Runtimes do Host em `capabilities.sharedRuntimes`:
   - `fonts: "^1.0.0"` → fontes Liberation em `context.fontsBaseUrl`;
-  - `openscad: "^1.0.0"` → Worker do OpenSCAD em `context.openscadWorkerUrl`. Crie a **própria** instância com
-    `new OpenScadClient({ workerUrl, fontsBaseUrl })` (`@imprimeai/tool-openscad`): cancelar ou estourar o tempo
-    encerra só ela, nunca as compilações de modelos `.scad` dos usuários.
+  - `openscad: "^1.0.0"` → Worker do OpenSCAD em `context.openscadWorkerUrl`. A ferramenta tem a **própria**
+    instância (`@imprimeai/tool-openscad`): cancelar ou estourar o tempo encerra só ela, nunca as compilações de
+    modelos `.scad` dos usuários.
+    - `parametric-module`: `setup(host) { configureOpenScad(host) }` e, no gerador,
+      `compileScadToPlates(getOpenScadClient(), scad, { modelName, plateLabels, signal })` (cache LRU incluso);
+      exemplos: `imprime-ai-tools/tools/{parametric-box,gridfinity,molds}`.
+    - `embed-app`: `new OpenScadClient({ workerUrl, fontsBaseUrl })` no `onInit` (ver `imprime-ai-tool-stl-splitter`).
+- Mesa da impressora: `context.maxBedMm` (no Worker, `ctx.host.maxBedMm`).
+- Imagens enviadas pelo usuário: `rasterizeImageBlob` / `traceImageFileToShapes` (`@imprimeai/tool-geometry`)
+  funcionam no Worker (`createImageBitmap` + `OffscreenCanvas`).
 - `locales/{pt,en,es}.json` com as mesmas chaves (o `imprime-tool validate` confere).
 
 ## 3. Código
