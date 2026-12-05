@@ -1,0 +1,39 @@
+name: release
+
+# Gera o artefato imutável (Release "<id>-v<versão>") de uma ferramenta.
+# Não publica no bucket: depois rode catalog-publish-dev no ImprimeAI/imprime-ai-tool-publisher.
+# Num repositório de ferramenta real (pasta movida para a raiz), use tool-dir: "." e remova o input.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tool-dir:
+        description: Pasta da ferramenta
+        required: true
+        type: choice
+        options:
+          - parametric-module
+          - embed-app
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ inputs.tool-dir }}
+  cancel-in-progress: false
+
+jobs:
+  ci:
+    uses: ImprimeAI/imprime-ai-tool-sdk/.github/workflows/reusable-tool-ci.yml@v1
+    permissions:
+      contents: read
+      packages: read
+
+  release:
+    needs: ci
+    uses: ImprimeAI/imprime-ai-tool-sdk/.github/workflows/reusable-tool-release.yml@v1
+    with:
+      tool-dir: ${{ inputs.tool-dir }}
+    permissions:
+      contents: write
+      packages: read

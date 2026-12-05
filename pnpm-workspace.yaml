@@ -1,0 +1,11 @@
+# Os dois modos de exemplo. Num repositório de ferramenta real, fica só a pasta escolhida,
+# movida para a raiz (ver docs/CREATION_AND_RELEASE.md).
+packages:
+  - parametric-module
+  - embed-app
+
+allowBuilds:
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - '@imprimeai/*'

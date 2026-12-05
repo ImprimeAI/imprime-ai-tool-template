@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+  packages: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    # typecheck + testes + imprime-tool validate (+ build no embed-app), nos dois exemplos.
+    uses: ImprimeAI/imprime-ai-tool-sdk/.github/workflows/reusable-tool-ci.yml@v1
+    permissions:
+      contents: read
+      packages: read

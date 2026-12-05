@@ -1,0 +1,7 @@
+{
+  "meta": { "title": "Cubo de exemplo", "shortTitle": "Cubo", "description": "Ferramenta de exemplo do template." },
+  "groups": { "dimensions": "Dimensões", "style": "Estilo" },
+  "params": { "sizeMm": "Lado (mm)", "withBase": "Base colorida", "baseColor": "Cor da base", "color": "Cor do cubo" },
+  "presets": { "small": "Pequeno", "bigBase": "Grande com base" },
+  "messages": { "large": "Cubo de {size} mm: confira o tempo de impressão." }
+}

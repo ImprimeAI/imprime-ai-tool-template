@@ -1,0 +1,41 @@
+{
+  "name": "example-box",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "validate": "imprime-tool validate .",
+    "build": "imprime-tool build .",
+    "dev": "imprime-tool dev . --fonts ../../imprime-ai-ui/public/fonts --openscad ../../imprime-ai-ui/public/openscad",
+    "check": "pnpm run typecheck && pnpm run test && pnpm run validate && pnpm run build"
+  },
+  "dependencies": {
+    "@imprimeai/tool-core": "^0.4.0",
+    "@imprimeai/tool-exporters": "^0.4.0",
+    "@imprimeai/tool-geometry": "^0.4.0",
+    "@imprimeai/tool-protocol": "^0.4.0",
+    "@imprimeai/tool-ui-tokens": "^0.4.0",
+    "jszip": "^3.10.1",
+    "lucide-vue-next": "^1.0.0",
+    "opentype.js": "^2.0.0",
+    "three": "^0.170.0",
+    "vue": "^3.5.32"
+  },
+  "devDependencies": {
+    "@imprimeai/tool-cli": "^0.4.0",
+    "@imprimeai/tool-testing": "^0.4.0",
+    "@types/node": "^24.12.2",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vue/tsconfig": "^0.9.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "~6.0.0",
+    "vite": "^8.0.8",
+    "vitest": "^5.1.1",
+    "vue-tsc": "^3.2.6"
+  }
+}

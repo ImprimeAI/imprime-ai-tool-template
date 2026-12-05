@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Caja de ejemplo",
+    "shortTitle": "Caja",
+    "description": "App embed-app de ejemplo de la plantilla."
+  },
+  "tools": {
+    "params": {
+      "groups": {
+        "geometry": "Geometría",
+        "content": "Contenido",
+        "dimensions": "Dimensiones",
+        "style": "Estilo y Acabado",
+        "colors": "Colores Sugeridos"
+      },
+      "example": {
+        "w": "Ancho",
+        "d": "Profundidad",
+        "h": "Alto",
+        "color": "Color",
+        "presets": {
+          "cube": "Cubo 30 mm",
+          "flat": "Placa"
+        }
+      }
+    },
+    "studio": {
+      "presetsLabel": "Modelos base",
+      "switchOn": "Sí",
+      "switchOff": "No",
+      "selectFile": "Seleccionar archivo...",
+      "clearFile": "Quitar archivo",
+      "parametersCount": "{count} parámetro(s)",
+      "resetDefaults": "Restaurar Valores",
+      "pendingChanges": "Parámetros modificados — haz clic para actualizar la vista 3D.",
+      "generating": "Generando modelo 3D...",
+      "updatePreview": "Actualizar Modelo 3D"
+    }
+  }
+}

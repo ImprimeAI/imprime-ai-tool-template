@@ -1,0 +1,30 @@
+{
+  "name": "example-cube",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "validate": "imprime-tool validate .",
+    "build": "imprime-tool build .",
+    "dev": "imprime-tool dev . --fonts ../../imprime-ai-ui/public/fonts",
+    "check": "pnpm run typecheck && pnpm run test && pnpm run validate"
+  },
+  "dependencies": {
+    "@imprimeai/tool-core": "^0.4.0",
+    "@imprimeai/tool-geometry": "^0.4.0",
+    "@imprimeai/tool-protocol": "^0.4.0",
+    "jszip": "^3.10.1",
+    "opentype.js": "^2.0.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@imprimeai/tool-cli": "^0.4.0",
+    "@imprimeai/tool-testing": "^0.4.0",
+    "@types/node": "^22.10.0",
+    "@types/three": "^0.170.0",
+    "typescript": "~6.0.0",
+    "vitest": "^5.1.1"
+  }
+}

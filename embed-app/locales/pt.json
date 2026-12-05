@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Caixa de exemplo",
+    "shortTitle": "Caixa",
+    "description": "App embed-app de exemplo do template."
+  },
+  "tools": {
+    "params": {
+      "groups": {
+        "geometry": "Geometria",
+        "content": "Conteúdo",
+        "dimensions": "Dimensões",
+        "style": "Estilo & Acabamento",
+        "colors": "Cores Sugeridas"
+      },
+      "example": {
+        "w": "Largura",
+        "d": "Profundidade",
+        "h": "Altura",
+        "color": "Cor",
+        "presets": {
+          "cube": "Cubo 30 mm",
+          "flat": "Placa"
+        }
+      }
+    },
+    "studio": {
+      "presetsLabel": "Modelos prontos",
+      "switchOn": "Sim",
+      "switchOff": "Não",
+      "selectFile": "Selecionar arquivo...",
+      "clearFile": "Limpar arquivo",
+      "parametersCount": "{count} parâmetro(s)",
+      "resetDefaults": "Restaurar Padrões",
+      "pendingChanges": "Parâmetros alterados — clique para atualizar o preview 3D.",
+      "generating": "Gerando modelo 3D...",
+      "updatePreview": "Atualizar Modelo 3D"
+    }
+  }
+}

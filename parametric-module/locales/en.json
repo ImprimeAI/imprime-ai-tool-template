@@ -1,0 +1,7 @@
+{
+  "meta": { "title": "Example cube", "shortTitle": "Cube", "description": "Template example tool." },
+  "groups": { "dimensions": "Dimensions", "style": "Style" },
+  "params": { "sizeMm": "Side (mm)", "withBase": "Colored base", "baseColor": "Base color", "color": "Cube color" },
+  "presets": { "small": "Small", "bigBase": "Large with base" },
+  "messages": { "large": "{size} mm cube: check the print time." }
+}

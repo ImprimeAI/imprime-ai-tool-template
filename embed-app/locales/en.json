@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "Example box",
+    "shortTitle": "Box",
+    "description": "Template example embed-app."
+  },
+  "tools": {
+    "params": {
+      "groups": {
+        "geometry": "Geometry",
+        "content": "Content",
+        "dimensions": "Dimensions",
+        "style": "Style & Finish",
+        "colors": "Suggested Colors"
+      },
+      "example": {
+        "w": "Width",
+        "d": "Depth",
+        "h": "Height",
+        "color": "Color",
+        "presets": {
+          "cube": "30 mm cube",
+          "flat": "Plate"
+        }
+      }
+    },
+    "studio": {
+      "presetsLabel": "Quick presets",
+      "switchOn": "Yes",
+      "switchOff": "No",
+      "selectFile": "Choose file...",
+      "clearFile": "Clear file",
+      "parametersCount": "{count} parameter(s)",
+      "resetDefaults": "Reset Defaults",
+      "pendingChanges": "Parameters changed — click to update the 3D preview.",
+      "generating": "Generating 3D model...",
+      "updatePreview": "Update 3D Model"
+    }
+  }
+}
